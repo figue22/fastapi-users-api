@@ -2,10 +2,6 @@
 
 API REST para gestión de usuarios con autenticación mediante JSON Web Tokens (JWT), documentación interactiva automática y base de datos PostgreSQL.
 
-## 🚀 Demo en vivo
-
-- Documentación interactiva (Swagger): [https://fastapi-users-api-x0v3.onrender.com/docs](https://fastapi-users-api-x0v3.onrender.com/docs)
-
 ## 🛠️ Tecnologías
 
 - **FastAPI** — framework web
@@ -45,6 +41,3 @@ Luego abre `http://localhost:8000/docs`
 | GET | `/users/me` | Ver perfil propio | Sí |
 | GET | `/users/` | Listar todos los usuarios | Sí |
 
-## 📄 Licencia
-
-MIT
